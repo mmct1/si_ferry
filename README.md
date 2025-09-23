@@ -1,2 +1,3 @@
-# si_ferry
-visualizing staten island ferry ridership
+# Visualizing Staten Island Ferry ridership
+
+* (Work in progres)*
